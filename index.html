@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE LAST FRAME — Choose how you want to feel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300;1,9..144,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style/style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<nav>
+  <div class="logo">THE LAST <b>FRAME</b></div>
+  <button class="burger" aria-label="Menu" id="bg">☰</button>
+  <div class="links" id="lk">
+    <button data-v="home">Home</button><button data-v="quiz">Discover</button><button data-v="gems">Hidden Gems</button><button data-v="cmp">Compare</button><button data-v="watch">My Watchlist</button><button data-v="jour">Film Journal</button><button data-v="about">About</button>
+  </div>
+  <div class="srch"><input id="si" type="search" placeholder="Search films…" aria-label="Search films" autocomplete="off"><div class="sr" id="sr"></div></div>
+</nav>
+
+<main>
+<section class="view" id="v-home">
+  <div class="hero"><div class="vf"></div><div class="tc" id="tc">00:00:00:00</div><div class="wrap">
+    <h1>What do you want to <i>feel</i> tonight?</h1>
+    <p class="s">Forget genres. Tell us what kind of experience you're looking for, and we'll find the film that stays with you long after the credits.</p>
+    <button class="btn p" id="c1">Discover your next film</button><button class="btn g" id="c2">Explore the collection</button>
+  </div><div class="tick"><div id="tk"></div></div></div>
+  <div class="wrap sec" id="moods">
+    <h2>Choose your experience</h2>
+    <p class="lead">Pick one mood, or combine several. Every film you see is scored against what you choose.</p>
+    <div class="moods" id="mg"></div>
+    <div class="bar"><span id="mc">Nothing chosen yet</span><button class="btn p" id="go">Continue</button></div>
+  </div>
+</section>
+
+<section class="view" id="v-quiz"><div class="wrap pg"><div class="quiz"><div class="prog" id="pr"></div><div id="qb"></div></div></div></section>
+<section class="view" id="v-res"><div class="wrap pg" id="rs"></div></section>
+<section class="view" id="v-gems"><div class="wrap pg" id="gm"></div></section>
+<section class="view" id="v-coll"><div class="wrap pg" id="cl"></div></section>
+<section class="view" id="v-cmp"><div class="wrap pg" id="cm"></div></section>
+<section class="view" id="v-watch"><div class="wrap pg" id="wl"></div></section>
+<section class="view" id="v-jour"><div class="wrap pg" id="jn"></div></section>
+<section class="view" id="v-about"><div class="wrap pg about">
+  <h1 style="font-size:clamp(2.4rem,6vw,5rem);margin-bottom:40px">Why this exists</h1>
+  <p>Cinema is more than genres, ratings, and popularity.</p>
+  <p>Sometimes you want to question reality. Sometimes you want to feel something deeply. Sometimes you simply want a film that makes you forget the world for two hours.</p>
+  <p>THE LAST FRAME helps you discover films based on the experience you're searching for.</p>
+  <p>Because the best movie isn't always the highest-rated one. It's the one that finds you at the right moment.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>Every mood has a movie. Every movie leaves a feeling.</span><span>Film data &amp; images by <a href="https://www.themoviedb.org" target="_blank" rel="noopener">TMDB</a> — this product uses the TMDB API but is not endorsed or certified by TMDB. Posters &amp; summaries from <a href="https://en.wikipedia.org" target="_blank" rel="noopener">Wikipedia</a> (CC BY-SA). Add a TMDB key for official art: <button id="ks">TMDB key</button> &nbsp;·&nbsp; <button id="kg">Gemini key</button></span></div></footer>
+
+<div class="md" id="md" role="dialog" aria-modal="true"><div class="box" id="bx"></div></div>
+<datalist id="fl"></datalist><div id="cu"></div><div class="toast" id="ts"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
